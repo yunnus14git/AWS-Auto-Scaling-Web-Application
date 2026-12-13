@@ -1,2 +1,60 @@
 # AWS-Auto-Scaling-Web-Application
 Highly Available Web Application using AWS EC2, ALB, Auto Scaling and CloudWatch
+
+## Project Overview
+This project demonstrates a highly available and scalable web application built using Amazon Web Services (AWS).
+
+The application uses an Application Load Balancer to distribute incoming HTTP traffic across multiple EC2 instances. An Auto Scaling Group automatically adjusts the number of EC2 instances based on CPU utilization.
+
+## Architecture
+
+**User → Application Load Balancer → Target Group → EC2 Instances**
+
+The Auto Scaling Group manages EC2 instances, while CloudWatch monitors CPU utilization and supports automatic scaling.
+
+## AWS Services Used
+
+- **Amazon EC2:** Hosts the web application.
+- **Amazon VPC:** Provides network infrastructure.
+- **Application Load Balancer:** Distributes incoming traffic.
+- **Auto Scaling Group:** Automatically adjusts EC2 capacity.
+- **Amazon CloudWatch:** Monitors CPU utilization.
+- **IAM:** Provides permissions to AWS resources.
+- **Amazon Linux 2023:** Operating system.
+- **Apache:** Web server.
+
+## Key Features
+
+- High availability across two Availability Zones.
+- Load balancing using an Application Load Balancer.
+- Automatic EC2 scaling based on CPU utilization.
+- Health checks through the Target Group.
+- Static website hosted using Apache.
+
+## Auto Scaling Configuration
+
+- Minimum capacity: 1
+- Desired capacity: 2
+- Maximum capacity: 3
+- CPU target tracking: 50%
+
+*These are the intended project settings; verify the current AWS configuration before using them as final values.*
+
+## Technologies
+
+AWS | Linux | Apache | Git | GitHub
+
+## Learning Outcomes
+
+- Created AWS networking infrastructure.
+- Configured EC2 instances and Apache.
+- Created an Application Load Balancer.
+- Configured an Auto Scaling Group.
+- Tested automatic scaling and instance replacement.
+- Documented the project using GitHub.
+
+## Author
+
+Yunnus Mangalgiri
+Cloud & DevOps Fresher
+
