@@ -8,9 +8,21 @@ The application uses an Application Load Balancer to distribute incoming HTTP tr
 
 ## Architecture
 
+```mermaid
+flowchart TD
+    A[User / Internet] --> B[Application Load Balancer]
+    B --> C[Target Group]
+    C --> D[EC2 Instance 1]
+    C --> E[EC2 Instance 2]
+    C --> F[EC2 Instance 3]
+    G[Auto Scaling Group] --> D
+    G --> E
+    G --> F
+    H[Amazon CloudWatch] --> G
 **User → Application Load Balancer → Target Group → EC2 Instances**
 
 The Auto Scaling Group manages EC2 instances, while CloudWatch monitors CPU utilization and supports automatic scaling.
+
 
 ## AWS Services Used
 
