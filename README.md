@@ -6,7 +6,6 @@ This project demonstrates a highly available and scalable web application built 
 
 The application uses an Application Load Balancer to distribute incoming HTTP traffic across multiple EC2 instances. An Auto Scaling Group automatically adjusts the number of EC2 instances based on CPU utilization.
 
-## Architecture
 
 
 ## Architecture
