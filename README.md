@@ -78,22 +78,22 @@ AWS | Linux | Apache | Git | GitHub
 ## Project Screenshots
 
 ### VPC and Networking
-![VPC](vpc.png)
+![VPC](screenshots/vpc.png)
 
 ### EC2 Instances
-![EC2 Instances](Running_instances.png)
+![EC2 Instances](screenshots/Running_instances.png)
 
 ### Target Group
-![Target Group](target_group.png)
+![Target Group](screenshots/target_group.png)
 
 ### Auto Scaling Group
-![Auto Scaling Group](ASG.png)
+![Auto Scaling Group](screenshots/ASG.png)
 
 ### Scaling Policy
-![Scaling Policy](ASG-Policy.png)
+![Scaling Policy](screenshots/ASG-Policy.png)
 
 ### Live Application
-![Live Website](ALB.png)
+![Live Website](screenshots/ALB.png)
 
 ## Author
 
