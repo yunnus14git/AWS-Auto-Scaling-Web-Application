@@ -54,7 +54,7 @@ The Auto Scaling Group manages EC2 instances, while CloudWatch monitors CPU util
 
 ## Auto Scaling Configuration
 
-- Minimum capacity: 1
+- Minimum capacity: 2
 - Desired capacity: 2
 - Maximum capacity: 3
 - CPU target tracking: 50%
