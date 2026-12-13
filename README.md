@@ -75,6 +75,26 @@ AWS | Linux | Apache | Git | GitHub
 - Tested automatic scaling and instance replacement.
 - Documented the project using GitHub.
 
+## Project Screenshots
+
+### VPC and Networking
+![VPC](vpc.png)
+
+### EC2 Instances
+![EC2 Instances](Running_instances.png)
+
+### Target Group
+![Target Group](target_group.png)
+
+### Auto Scaling Group
+![Auto Scaling Group](ASG.png)
+
+### Scaling Policy
+![Scaling Policy](ASG-Policy.png)
+
+### Live Application
+![Live Website](ALB.png)
+
 ## Author
 
 Yunnus Mangalgiri
